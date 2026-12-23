@@ -67,12 +67,10 @@ button:focus-visible{outline:3px solid #ffcf3a;outline-offset:2px}
 #nzR{right:calc(14*var(--u))}#nzL{left:calc(14*var(--u));background:rgba(48,41,33,.25)}
 #app.rdy #nzR{opacity:.9;animation:nudge 1.6s ease-in-out infinite}#app.rdy.back #nzL{opacity:.55}
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(calc(10*var(--u)))}}
-#coach{position:absolute;inset:0;z-index:70;display:flex;pointer-events:none;opacity:0;transition:opacity .5s}
+#app.fin #nzR{display:none}
+#coach{position:absolute;right:calc(10*var(--u));top:calc(50% + max(26px,60*var(--u)));z-index:70;pointer-events:none;opacity:0;transition:opacity .5s}
 #coach.on{opacity:1}
-#coach div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(20*var(--u));color:#fff5e2;font-weight:700;font-size:calc(54*var(--u));text-align:center;line-height:1.1}
-#coach .l{width:22%;background:rgba(20,10,0,.62);border-right:calc(4*var(--u)) dashed rgba(255,245,226,.6)}
-#coach .r{flex:1;background:rgba(161,58,53,.55)}
-#coach svg{width:calc(150*var(--u));height:calc(150*var(--u));animation:fingertap 1.3s ease-in-out infinite}
+#coach svg{display:block;width:calc(170*var(--u));height:calc(170*var(--u));filter:drop-shadow(0 calc(6*var(--u)) calc(10*var(--u)) rgba(0,0,0,.5));animation:fingertap 1.3s ease-in-out infinite}
 .chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:calc(10*var(--u)) calc(40*var(--u));font-weight:700;font-size:max(18px,calc(50*var(--u)));color:var(--red);background:var(--paper);border:max(2px,calc(5*var(--u))) solid var(--red);border-radius:46% 54% 40% 60%/62% 44% 56% 38%;white-space:nowrap}
 .chip.ink{color:var(--ink);border-color:var(--ink)}
 /* reader choices: big hand-drawn cards */
